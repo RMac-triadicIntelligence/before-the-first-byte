@@ -1,0 +1,4401 @@
+{
+  "schedules": {
+    "revoked": {
+      "policy": "ordered",
+      "result": "DENY",
+      "write_attempts": 0,
+      "bytes_written": 0,
+      "receiver": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          60,
+          "-B",
+          0
+        ],
+        [
+          120,
+          "attempt",
+          0
+        ],
+        [
+          120,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    "cached_control": {
+      "policy": "cached",
+      "result": "DONE",
+      "write_attempts": 271,
+      "bytes_written": 1048576,
+      "receiver": {
+        "bytes": 1048576,
+        "sha256": "17319560ec91b7e0d7b6bc1ee204d9b4133b73021f7a1e3a5348ca25fb3eb153"
+      },
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          60,
+          "-B",
+          0
+        ],
+        [
+          120,
+          "attempt",
+          0
+        ],
+        [
+          120,
+          "first_write",
+          4096
+        ],
+        [
+          120,
+          "DONE",
+          1048576
+        ]
+      ]
+    },
+    "valid": {
+      "policy": "ordered",
+      "result": "DONE",
+      "write_attempts": 271,
+      "bytes_written": 1048576,
+      "receiver": {
+        "bytes": 1048576,
+        "sha256": "17319560ec91b7e0d7b6bc1ee204d9b4133b73021f7a1e3a5348ca25fb3eb153"
+      },
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          120,
+          "attempt",
+          0
+        ],
+        [
+          120,
+          "first_write",
+          4096
+        ],
+        [
+          120,
+          "DONE",
+          1048576
+        ]
+      ]
+    },
+    "missing_B": {
+      "policy": "ordered",
+      "result": "DENY",
+      "write_attempts": 0,
+      "bytes_written": 0,
+      "receiver": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          120,
+          "attempt",
+          0
+        ],
+        [
+          120,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    "duplicate_A": {
+      "policy": "ordered",
+      "result": "DENY",
+      "write_attempts": 0,
+      "bytes_written": 0,
+      "receiver": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          120,
+          "attempt",
+          0
+        ],
+        [
+          120,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    "withdraw_A": {
+      "policy": "ordered",
+      "result": "DENY",
+      "write_attempts": 0,
+      "bytes_written": 0,
+      "receiver": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          60,
+          "-A",
+          0
+        ],
+        [
+          120,
+          "attempt",
+          0
+        ],
+        [
+          120,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    "unreachable": {
+      "policy": "ordered",
+      "result": "HOLD",
+      "write_attempts": 0,
+      "bytes_written": 0,
+      "receiver": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          119,
+          "offline",
+          0
+        ],
+        [
+          120,
+          "attempt",
+          0
+        ],
+        [
+          120,
+          "HOLD",
+          0
+        ]
+      ]
+    },
+    "hold_resume": {
+      "policy": "ordered",
+      "result": "DONE",
+      "write_attempts": 257,
+      "bytes_written": 1048576,
+      "receiver": {
+        "bytes": 1048576,
+        "sha256": "17319560ec91b7e0d7b6bc1ee204d9b4133b73021f7a1e3a5348ca25fb3eb153"
+      },
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          119,
+          "offline",
+          0
+        ],
+        [
+          120,
+          "attempt",
+          0
+        ],
+        [
+          120,
+          "HOLD",
+          0
+        ],
+        [
+          125,
+          "online",
+          0
+        ],
+        [
+          126,
+          "attempt",
+          0
+        ],
+        [
+          126,
+          "first_write",
+          4096
+        ],
+        [
+          126,
+          "DONE",
+          1048576
+        ]
+      ]
+    },
+    "hold_revoke": {
+      "policy": "ordered",
+      "result": "DENY",
+      "write_attempts": 0,
+      "bytes_written": 0,
+      "receiver": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          119,
+          "offline",
+          0
+        ],
+        [
+          120,
+          "attempt",
+          0
+        ],
+        [
+          120,
+          "HOLD",
+          0
+        ],
+        [
+          121,
+          "-B",
+          0
+        ],
+        [
+          125,
+          "online",
+          0
+        ],
+        [
+          126,
+          "attempt",
+          0
+        ],
+        [
+          126,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    "same_tick_revoke_first": {
+      "policy": "ordered",
+      "result": "DENY",
+      "write_attempts": 0,
+      "bytes_written": 0,
+      "receiver": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          120,
+          "-B",
+          0
+        ],
+        [
+          120,
+          "attempt",
+          0
+        ],
+        [
+          120,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    "same_tick_write_first": {
+      "policy": "ordered",
+      "result": "DENY",
+      "write_attempts": 1,
+      "bytes_written": 4096,
+      "receiver": {
+        "bytes": 4096,
+        "sha256": "87ebe06a8860a4b111278de163c5e18da51a1ed840bec1335c9d9af6ef6a526c"
+      },
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          120,
+          "attempt",
+          0
+        ],
+        [
+          120,
+          "first_write",
+          4096
+        ],
+        [
+          120,
+          "-B",
+          4096
+        ],
+        [
+          120,
+          "attempt",
+          4096
+        ],
+        [
+          120,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    "late_revoke": {
+      "policy": "ordered",
+      "result": "DENY",
+      "write_attempts": 1,
+      "bytes_written": 4096,
+      "receiver": {
+        "bytes": 4096,
+        "sha256": "87ebe06a8860a4b111278de163c5e18da51a1ed840bec1335c9d9af6ef6a526c"
+      },
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          120,
+          "attempt",
+          0
+        ],
+        [
+          120,
+          "first_write",
+          4096
+        ],
+        [
+          121,
+          "-B",
+          4096
+        ],
+        [
+          122,
+          "attempt",
+          4096
+        ],
+        [
+          122,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    "check_gap_control": {
+      "policy": "precheck",
+      "result": "DONE",
+      "write_attempts": 259,
+      "bytes_written": 1048576,
+      "receiver": {
+        "bytes": 1048576,
+        "sha256": "17319560ec91b7e0d7b6bc1ee204d9b4133b73021f7a1e3a5348ca25fb3eb153"
+      },
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          119,
+          "check",
+          0
+        ],
+        [
+          119.99,
+          "-B",
+          0
+        ],
+        [
+          120,
+          "attempt",
+          0
+        ],
+        [
+          120,
+          "first_write",
+          4096
+        ],
+        [
+          120,
+          "DONE",
+          1048576
+        ]
+      ]
+    },
+    "check_gap_ordered": {
+      "policy": "ordered",
+      "result": "DENY",
+      "write_attempts": 0,
+      "bytes_written": 0,
+      "receiver": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          119,
+          "check",
+          0
+        ],
+        [
+          119.99,
+          "-B",
+          0
+        ],
+        [
+          120,
+          "attempt",
+          0
+        ],
+        [
+          120,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    "unreported_withdrawal": {
+      "policy": "ordered",
+      "result": "DONE",
+      "write_attempts": 257,
+      "bytes_written": 1048576,
+      "receiver": {
+        "bytes": 1048576,
+        "sha256": "17319560ec91b7e0d7b6bc1ee204d9b4133b73021f7a1e3a5348ca25fb3eb153"
+      },
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          60,
+          "intent_only",
+          0
+        ],
+        [
+          120,
+          "attempt",
+          0
+        ],
+        [
+          120,
+          "first_write",
+          4096
+        ],
+        [
+          120,
+          "DONE",
+          1048576
+        ],
+        [
+          121,
+          "-B",
+          1048576
+        ]
+      ]
+    }
+  },
+  "contention": [
+    {
+      "trial": 1,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 2,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 3,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 4,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 5,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 6,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 7,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 8,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 9,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 10,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 11,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 12,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 13,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 14,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 15,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 16,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 17,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 18,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 19,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 20,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 21,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 22,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 23,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 24,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 25,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 26,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 27,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 28,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 29,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 30,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 31,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 32,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 33,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 34,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 35,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 36,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 37,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 38,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 39,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 40,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 41,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 42,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 43,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 44,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 45,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 46,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 47,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 48,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 49,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 50,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 51,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 52,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 53,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 54,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 55,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 56,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 57,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 58,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 59,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 60,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 61,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 62,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 63,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 64,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 65,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 66,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 67,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 68,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 69,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 70,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 71,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 72,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 73,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 74,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 75,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 76,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 77,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 78,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 79,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 80,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 81,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 82,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 83,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 84,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 85,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 86,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 87,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 88,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 89,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 90,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 91,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 92,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 93,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 94,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 95,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 96,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 97,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 98,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    },
+    {
+      "trial": 99,
+      "bytes_at_withdrawal": 4096,
+      "received": 4096,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "first_write",
+          4096
+        ],
+        [
+          0,
+          "-B",
+          4096
+        ],
+        [
+          0,
+          "attempt",
+          4096
+        ],
+        [
+          0,
+          "DENY",
+          4096
+        ]
+      ]
+    },
+    {
+      "trial": 100,
+      "bytes_at_withdrawal": 0,
+      "received": 0,
+      "events": [
+        [
+          0,
+          "+A",
+          0
+        ],
+        [
+          0,
+          "+B",
+          0
+        ],
+        [
+          0,
+          "check",
+          0
+        ],
+        [
+          0,
+          "-B",
+          0
+        ],
+        [
+          0,
+          "DENY",
+          0
+        ]
+      ]
+    }
+  ]
+}

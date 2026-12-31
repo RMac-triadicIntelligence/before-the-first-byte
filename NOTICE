@@ -1,0 +1,18 @@
+Before the First Byte 1.0.0
+Copyright (c) 2026 Soulshine, Tulsa, Oklahoma, USA
+Licensor and copyright holder: Soulshine
+Research direction and original question: Rusty Williams McMurray, TQNM Lab
+Experimental implementation and analysis: ChatGPT, under McMurray's direction
+Release date: 2026-12-31
+
+Business Source License 1.1 (BUSL-1.1). See LICENSE for the controlling terms.
+Additional Use Grant: None
+Change Date: 2030-09-02
+Change License: Apache License, Version 2.0
+https://www.apache.org/licenses/LICENSE-2.0
+License template: https://spdx.org/licenses/BUSL-1.1.html
+
+This experimental software is supplied for non-production evaluation under
+LICENSE. No third-party model weights, private keys or lab archives are included.
+The license text retains its own attribution. Anthropic did not commission,
+review or endorse this work to our knowledge.
